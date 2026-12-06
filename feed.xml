@@ -4,10 +4,17 @@
     <title>Prompt Engineering &amp; LLM Tuning Hub</title>
     <link>https://prompt-engineering-tuning-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 08:13:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:38:25 GMT</lastBuildDate>
     <atom:link href="https://prompt-engineering-tuning-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Anthropic Claude Discord (Discord)</title>
+      <link>https://discord.gg/anthropic</link>
+      <guid isPermaLink="false">https://prompt-engineering-tuning-hub.netlify.app/#prompt-engineering-llm-tuning-hub-discord-13-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 09:38:25 GMT</pubDate>
+      <description>Newly verified community added to Prompt Engineering &amp; LLM Tuning Hub: Community server discussing Claude API integrations, prompt techniques, and AI safety evaluations.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/ClaudeAI Anthropic Community (Reddit)</title>
       <link>https://www.reddit.com/r/ClaudeAI/</link>
       <guid isPermaLink="false">https://prompt-engineering-tuning-hub.netlify.app/#prompt-engineering-llm-tuning-hub-reddit-12-2026-12-02</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://prompt-engineering-tuning-hub.netlify.app/#prompt-engineering-tuning-hub-forum-20261015-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:04:08 GMT</pubDate>
-      <description>Newly verified community added to Prompt Engineering &amp; LLM Tuning Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://prompt-engineering-tuning-hub.netlify.app/#prompt-engineering-tuning-hub-forum-20261015-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:10:24 GMT</pubDate>
       <description>Newly verified community added to Prompt Engineering &amp; LLM Tuning Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
